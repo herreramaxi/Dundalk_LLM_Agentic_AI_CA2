@@ -1,0 +1,56 @@
+[
+  {
+    "name": "2014_Financial_Data",
+    "description": "This dataset contains financial information for various companies, likely from the year 2014, as indicated by the file name. It includes key financial metrics such as Revenue, Cost of Revenue, Gross Profit, Operating Income, and Net Income, along with various expense categories like R&D Expenses and SG&A Expense. The dataset also features numerous financial ratios and growth metrics, providing a comprehensive view of company performance and valuation, with a notable presence of numeric fields representing monetary values and percentages.",
+    "file_path": "Datasets\\2014_Financial_Data.csv",
+    "url": null
+  },
+  {
+    "name": "2015_Financial_Data",
+    "description": "This dataset contains financial information for 4120 companies, likely for the year 2015, as indicated by the file name. Key columns include \"Revenue,\" \"Gross Profit,\" \"Net Income,\" and various expense categories like \"Cost of Revenue,\" \"R&D Expenses,\" and \"SG&A Expense.\" The dataset also includes numerous financial ratios and growth metrics, as well as balance sheet items such as \"Total assets,\" \"Total liabilities,\" and \"Total shareholders equity.\" A notable characteristic is the presence of multiple columns related to earnings per share (EPS) and various valuation multiples like \"PE ratio\" and \"Price to Sales Ratio.\"",
+    "file_path": "Datasets\\2015_Financial_Data.csv",
+    "url": null
+  },
+  {
+    "name": "2016_Financial_Data",
+    "description": "This dataset contains financial information for 4797 companies, likely for the year 2016, as indicated by the file name. Key columns include financial performance metrics such as Revenue, Gross Profit, Net Income, and EPS, alongside balance sheet items like Total Assets and Total Liabilities. The dataset also features various financial ratios and growth rates, providing a comprehensive view of each company's financial health and performance.",
+    "file_path": "Datasets\\2016_Financial_Data.csv",
+    "url": null
+  },
+  {
+    "name": "2017_Financial_Data",
+    "description": "This dataset contains financial information for various companies in 2017, with 4960 rows and numerous columns detailing financial metrics. Key columns include \"Revenue,\" \"Gross Profit,\" \"Net Income,\" and \"Total Assets,\" all represented as floating-point numbers. The dataset also includes various financial ratios, growth rates, and per-share values, providing a comprehensive view of company financial performance and valuation.",
+    "file_path": "Datasets\\2017_Financial_Data.csv",
+    "url": null
+  },
+  {
+    "name": "2018_Financial_Data",
+    "description": "This dataset contains financial information for various companies, likely for the year 2018, with 4392 entries. Key columns include \"Revenue,\" \"Gross Profit,\" \"Net Income,\" and \"Total Assets,\" providing insights into a company's financial performance and balance sheet. The dataset also includes numerous financial ratios and growth metrics, such as \"Revenue Growth,\" \"Profit Margin,\" and \"Return on Equity,\" offering a comprehensive view of financial health and operational efficiency. Additionally, it contains market valuation metrics like \"Market Cap\" and \"PE ratio,\" and company sector information.",
+    "file_path": "Datasets\\2018_Financial_Data.csv",
+    "url": null
+  },
+  {
+    "name": "ff_factor_data-2000-2018",
+    "description": "This dataset contains monthly financial factor data from January 2000 to December 2018. The 'Date' column indicates the specific month and year, while 'Mkt-RF' represents the market risk premium. 'SMB' captures the size premium, 'HML' the value premium, 'RMW' the profitability premium, and 'CMA' the investment premium. 'RF' denotes the risk-free rate.",
+    "file_path": "Datasets\\ff_factor_data-2000-2018.csv",
+    "url": null
+  },
+  {
+    "name": "ff_portfolio_data-2000-2018",
+    "description": "This dataset contains monthly financial performance data for various sectors from January 2000 to December 2018. The dataset includes a 'Date' column representing the month and year, and numerous columns representing different industries such as 'Food', 'Mines', 'Oil', 'Clths' (Clothing), 'Durbl' (Durables), 'Chems' (Chemicals), 'Cnsum' (Consumer Goods), 'Cnstr' (Construction), 'Steel', 'FabPr' (Fabricated Products), 'Machn' (Machinery), 'Cars', 'Trans' (Transportation), 'Utils' (Utilities), 'Rtail' (Retail), 'Finan' (Financials), and 'Other'. All industry columns are numeric and appear to represent percentage changes or similar metrics.",
+    "file_path": "Datasets\\ff_portfolio_data-2000-2018.csv",
+    "url": null
+  },
+  {
+    "name": "prices-2012-2018",
+    "description": "This dataset contains historical stock prices for various companies from 2012 to 2018. The dataset includes a 'date' column and numerous columns, each representing a stock ticker symbol (e.g., 'AAPL', 'GOOG', 'MSFT'), with their corresponding closing prices as floating-point numbers. The data spans a seven-year period, offering a snapshot of stock market performance over that time.",
+    "file_path": "Datasets\\prices-2012-2018.csv",
+    "url": null
+  },
+  {
+    "name": "SHARADAR-TICKERS",
+    "description": "This dataset contains information on publicly traded companies, including their ticker symbols, names, and exchange listings. Key columns include `permaticker` (a unique identifier), `ticker` (the stock symbol), `name` (company name), `exchange` (where the stock is traded), and `isdelisted` (indicating if the company is no longer listed). It also provides industry classifications like `sicsector`, `sicindustry`, `sector`, and `industry`, along with financial scaling metrics for market capitalization and revenue. The dataset includes important dates such as `firstpricedate`, `lastpricedate`, `firstquarter`, and `lastquarter`, offering insights into the trading history and financial reporting periods of companies.",
+    "file_path": "Datasets\\SHARADAR-TICKERS.csv",
+    "url": null
+  }
+]
